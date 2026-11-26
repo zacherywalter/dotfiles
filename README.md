@@ -6,7 +6,7 @@ waybar inspired by [waybar-macos-sequoia](https://github.com/kamlendras/waybar-m
 ## Usage
 
 ```bash
-$ stow -S sway waybar zsh kitty tmux
+$ stow -S sway waybar zsh kitty tmux xcompose
 ```
 future packages to configure
 - clang-format flashfocus nvim tmux wofi zathura 
