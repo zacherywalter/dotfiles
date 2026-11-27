@@ -6,7 +6,10 @@ waybar inspired by [waybar-macos-sequoia](https://github.com/kamlendras/waybar-m
 ## Usage
 
 ```bash
-$ stow -S sway waybar zsh kitty tmux xcompose
+$ stow -S xcompose zsh tmux vim mouseless 
 ```
+xcompose is from [neo-layout](https://www.neo-layout.org/Layouts/neoqwertz/)
+mouseless is from [here](https://github.com/jbensmann/mouseless)
+
 future packages to configure
-- clang-format flashfocus nvim tmux wofi zathura 
+- clang-format flashfocus nvim tmux wofi zathura sway waybar kitty
