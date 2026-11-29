@@ -6,7 +6,7 @@ waybar inspired by [waybar-macos-sequoia](https://github.com/kamlendras/waybar-m
 ## Usage
 
 ```bash
-$ stow -S xcompose zsh tmux vim mouseless 
+$ stow -S xcompose zsh tmux vim code mouseless 
 ```
 xcompose is from [neo-layout](https://www.neo-layout.org/Layouts/neoqwertz/)
 mouseless is from [here](https://github.com/jbensmann/mouseless)

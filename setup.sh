@@ -1,7 +1,7 @@
 #!/bin/bash
 
 apt install stow
-apt install vim
+apt install vim-gtk3  # vim-gnome with system clipboard
 apt install zsh
 apt install zoxide
 apt install zsh-autosuggestions

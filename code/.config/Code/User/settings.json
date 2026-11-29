@@ -35,6 +35,7 @@
     },
     "terminal.integrated.scrollback": 10000,
     "claudeCode.preferredLocation": "panel",
+    "chat.viewSessions.orientation": "stacked",
 
 }
 
