@@ -3,6 +3,11 @@
 apt install stow
 apt install vim
 apt install zsh
+apt install zoxide
 apt install zsh-autosuggestions
 apt install fzf
 apt install tmux
+
+# brew install from brew.sh
+curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
+

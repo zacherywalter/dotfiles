@@ -17,9 +17,9 @@ layers:
   passThrough: true
   bindings:
     # quit mouse layer
-    q: layer initial
+    # q: layer initial
     # keep the mouse layer active
-    space: layer mouse
+    # space: layer mouse
     f: move  1  0
     s: move -1  0
     d: move  0  1
@@ -29,6 +29,6 @@ layers:
     j: speed 4.0
     k: speed 0.3
     l: speed 0.1
-    u: button left
+    space: button left
     i: button middle
     o: button right
