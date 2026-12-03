@@ -1,11 +1,10 @@
 {
     "keyboard.dispatch": "keyCode",
     "github.copilot.enable": {
-        "*": false,
+        "*": true,
         "plaintext": false,
         "markdown": false,
         "scminput": false,
-        "python": false,
         "cpp": false
     },
     "github.copilot.nextEditSuggestions.enabled": false,
