@@ -12,4 +12,4 @@ xcompose is from [neo-layout](https://www.neo-layout.org/Layouts/neoqwertz/)
 mouseless is from [here](https://github.com/jbensmann/mouseless)
 
 future packages to configure
-- clang-format flashfocus nvim tmux wofi zathura sway waybar kitty
+- clang-format flashfocus nvim wofi zathura sway waybar kitty

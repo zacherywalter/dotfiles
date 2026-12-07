@@ -18,4 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
 add-apt-repository ppa:nehemiaharchives/bbl
 apt install bbl
 
+# add some lines to crontab
+line="@reboot sudo mouseless --config ~/.config/mouseless/config.yaml"
+(crontab -u $(whoami) -l; echo "$line" ) | crontab -u $(whoami) -
 
