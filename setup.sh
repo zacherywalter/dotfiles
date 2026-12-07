@@ -9,6 +9,7 @@ apt install zsh-autosuggestions
 apt install fzf
 apt install tmux
 apt install expect
+apt install python
 
 # brew install from brew.sh
 curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
@@ -17,6 +18,10 @@ curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
 # https://github.com/nehemiaharchives/bbl
 add-apt-repository ppa:nehemiaharchives/bbl
 apt install bbl
+
+# [mouseless](https://github.com/jbensmann/mouseless)
+wget -O install.sh https://raw.githubusercontent.com/jbensmann/mouseless/refs/heads/main/install.sh
+sh install.sh
 
 # add some lines to crontab
 line="@reboot sudo mouseless --config ~/.config/mouseless/config.yaml"
