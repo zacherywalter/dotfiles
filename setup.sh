@@ -10,6 +10,7 @@ apt install fzf
 apt install tmux
 apt install expect
 apt install python
+apt install python-is-python3
 
 # brew install from brew.sh
 curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
