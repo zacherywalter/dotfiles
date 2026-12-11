@@ -3,6 +3,7 @@
 # terminal programs
 apt install stow
 apt install vim-gtk3  # vim-gnome with system clipboard
+apt install wl-clipboard  # for system clipboard copying in zsh vi-mode
 apt install zsh
 apt install zoxide
 apt install zsh-autosuggestions

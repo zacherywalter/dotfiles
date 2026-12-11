@@ -128,6 +128,18 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+# https://stackoverflow.com/questions/61466461/yank-in-visual-vim-mode-in-zsh-does-not-copy-to-clipboard-in-ordert-to-paste-w
+# # vi mode
+# bindkey -v
+# # Yank to the system clipboard
+# function vi-yank-xclip {
+#     zle vi-yank
+#    echo "$CUTBUFFER" | wl-copy
+# }
+# 
+# zle -N vi-yank-xclip
+# bindkey -M vicmd 'y' vi-yank-xclip
+
 
 export PATH=$PATH:~/scripts/bin  # add scripts to path
 alias syn='synonym'
